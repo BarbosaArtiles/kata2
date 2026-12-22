@@ -39,6 +39,7 @@ src/
 3. Ejecuta `Kata2Test` para lanzar las pruebas.
 
 ### Desde línea de comandos (Maven)
+Solo ti posee <i>Maven</i> instalado en su máquina.
 ```bash
 mvn test
 ```
@@ -71,4 +72,4 @@ Average age: 34.27
 - Invariancia del resultado al reordenar las filas o cambiar el origen del `InputStream`.
 
 ## Vídeo explicativo
-- **Enlace:** *(pendiente de añadir para la entrega final)*
+- **Enlace al vídeo:**  **_https://enlace.com_**
