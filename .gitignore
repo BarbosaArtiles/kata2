@@ -1,0 +1,68 @@
+### Resultados de compilación y binarios Java ###
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+out/
+bin/
+.kotlin
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.exe
+
+### Maven y Gradle ###
+.gradle/
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Logs y archivos temporales ###
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+hs_err_pid*
+
+### Credenciales y variables de entorno locales ###
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+### Sistema operativo (macOS y Windows) ###
+.DS_Store
+Thumbs.db
+desktop.ini
